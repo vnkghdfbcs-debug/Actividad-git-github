@@ -1,23 +1,132 @@
-# Portal Educativo
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Educativo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
 
-## Descripción
-El Portal Educativo es una página web creada para compartir
-información sobre nuestra institución y sus actividades.
+    <header>
+        <div class="contenedor encabezado">
+            <h1>Portal Educativo</h1>
 
-## Objetivos
-- Mostrar proyectos escolares.
-- Compartir actividades multimedia.
-- Dar a conocer la radio escolar.
-- Presentar el Festival Escolar de Arte, Tecnología y Música.
-- Facilitar la comunicación mediante un formulario de contacto.
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#institucion">Institución</a></li>
+                    <li><a href="#festival">Festival</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-## Tecnologías utilizadas
-- HTML5
-- CSS3
-- Flexbox
-- Grid
-- Media Queries
-- Google Fonts
+    <main>
 
-## Autor
-Proyecto educativo - 2026
+        <section id="inicio" class="portada">
+            <div class="contenedor">
+                <h2>Bienvenidos a nuestro Portal Educativo</h2>
+                <p>
+                    Un espacio para compartir aprendizajes,
+                    creatividad, proyectos y experiencias escolares.
+                </p>
+                <a href="#proyectos" class="boton">Conocé nuestros proyectos</a>
+            </div>
+        </section>
+
+        <section id="proyectos" class="seccion contenedor">
+            <h2>Nuestros proyectos</h2>
+            <p class="descripcion">
+                Conocé las actividades y producciones realizadas por nuestros estudiantes.
+            </p>
+
+            <div class="tarjetas">
+
+                <article class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600" alt="Estudiantes trabajando con computadoras">
+                    <h3>Administración</h3>
+                    <p>Organización y gestión de las actividades de nuestra institución.</p>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600" alt="Trabajo educativo con tecnología">
+                    <h3>Proyectos multimedia</h3>
+                    <p>Creación de contenidos digitales, audiovisuales y tecnológicos.</p>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?w=600" alt="Comunidad educativa">
+                    <h3>Institución</h3>
+                    <p>Un lugar de encuentro, aprendizaje y participación escolar.</p>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=600" alt="Micrófono de radio">
+                    <h3>Radio escolar</h3>
+                    <p>Un espacio para comunicar noticias, ideas y novedades de la escuela.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="institucion" class="institucion">
+            <div class="contenedor">
+                <h2>Nuestra institución</h2>
+                <p>
+                    Creemos en la educación como una herramienta para crecer,
+                    compartir conocimientos y desarrollar nuevas habilidades.
+                    Promovemos la creatividad, el compañerismo y el trabajo en equipo.
+                </p>
+            </div>
+        </section>
+
+        <section id="festival" class="seccion contenedor">
+            <h2>Festival Escolar de Arte, Tecnología y Música</h2>
+            <p class="descripcion">
+                Un encuentro para mostrar el talento, la creatividad y el trabajo
+                de toda nuestra comunidad educativa.
+            </p>
+
+            <div class="galeria">
+                <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=600" alt="Festival y espectáculo">
+                <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600" alt="Presentación musical">
+                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600" alt="Actividad artística">
+            </div>
+        </section>
+
+        <section id="contacto" class="contacto">
+            <div class="contenedor">
+                <h2>Contacto</h2>
+                <p>¿Querés comunicarte con nosotros? Completá el siguiente formulario.</p>
+
+                <form action="https://formspree.io/f/TU_ID" method="POST">
+
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ingresá tu nombre" required>
+
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" placeholder="Ingresá tu email" required>
+
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribí tu mensaje" required></textarea>
+
+                    <button type="submit">Enviar mensaje</button>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Portal Educativo ©️ 2026 - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
